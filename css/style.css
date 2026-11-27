@@ -155,3 +155,25 @@ th {
   overflow-y: auto;
   border: 1px solid #cccccc;
 }
+
+/* ===== 2-Column Page Grid ===== */
+.page-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0;
+  align-items: start;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.col-forms,
+.col-data {
+  padding: 0.5rem;
+}
+
+/* Stack to single column on mobile */
+@media (max-width: 900px) {
+  .page-grid {
+    grid-template-columns: 1fr;
+  }
+}
