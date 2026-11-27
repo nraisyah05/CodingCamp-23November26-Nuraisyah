@@ -1,0 +1,474 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold struktur file dan kerangka HTML": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777143484
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777153837
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777215265
+      }
+    ],
+    "2.1 Deklarasikan variabel state global dan konstanta di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777143774
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777222696
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777250360
+      }
+    ],
+    "2.2 Implementasikan fungsi `loadFromStorage()` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777143932
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777253731
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777282240
+      }
+    ],
+    "2.3 Implementasikan fungsi `saveToStorage()` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144049
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777257382
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777282416
+      }
+    ],
+    "3.1 Implementasikan fungsi-fungsi kalkulasi di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144182
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777285668
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777346906
+      }
+    ],
+    "3.2 Implementasikan fungsi `formatRupiah(amount)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144246
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777289057
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777347084
+      }
+    ],
+    "4.1 Tulis fungsi `renderSummary()` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144327
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777350786
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777377384
+      }
+    ],
+    "5.1 Implementasikan fungsi `validateExpense(name, amount, category, date)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144428
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777381061
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777425397
+      }
+    ],
+    "5.2 Implementasikan fungsi `addExpense(name, amount, category, date)` dan handler `handleExpenseSubmit(e)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144495
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777384972
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777425530
+      }
+    ],
+    "6.1 Tulis fungsi `renderExpenseTable(sortOrder)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144573
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777429307
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777773346
+      }
+    ],
+    "6.2 Implementasikan `deleteExpense(id)`, `handleExpenseDelete(id)`, dan `handleSortChange(e)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144673
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777433298
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777773446
+      }
+    ],
+    "7.1 Tulis fungsi `renderPieChart()` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144730
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777778054
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777828648
+      }
+    ],
+    "8.1 Implementasikan fungsi `validateIncome(source, amount, date)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777144855
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777832946
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777875257
+      }
+    ],
+    "8.2 Implementasikan fungsi `addIncome(source, amount, date)` dan handler `handleIncomeSubmit(e)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145024
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777837235
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777875552
+      }
+    ],
+    "9.1 Tulis fungsi `renderIncomeTable()` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145173
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777879924
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777914147
+      }
+    ],
+    "9.2 Implementasikan `deleteIncome(id)` dan `handleIncomeDelete(id)` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145245
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777884459
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777914289
+      }
+    ],
+    "10.1 Tulis fungsi `renderMonthlySummary()` di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145311
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777918054
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777948653
+      }
+    ],
+    "11.1 Tulis fungsi `renderAll()` dan logika inisialisasi di `js/app.js`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145411
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777953193
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777989905
+      }
+    ],
+    "11.2 Checkpoint — Verifikasi fungsionalitas inti": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145503
+      },
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777993668
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778267944
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778275314
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778339217
+      }
+    ],
+    "12. Implementasi layout responsif di `css/style.css`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145635
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778268102
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778345710
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778369003
+      }
+    ],
+    "13. Implementasi styling final di `css/style.css`": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145734
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778268180
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778372521
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778417194
+      }
+    ],
+    "14. Checkpoint akhir — Verifikasi keseluruhan aplikasi": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777145905
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778268247
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778420400
+      },
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778452928
+      }
+    ],
+    "2. Implementasi data model dan layer penyimpanan Local Storage": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777282485
+      }
+    ],
+    "3. Implementasi layer komputasi keuangan": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777347168
+      }
+    ],
+    "4. Implementasi Summary Section": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777377531
+      }
+    ],
+    "5. Implementasi validasi dan Expense Form": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777425604
+      }
+    ],
+    "6. Implementasi Expense Table dengan sort dan delete": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777773506
+      }
+    ],
+    "7. Implementasi Pie Chart": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777828771
+      }
+    ],
+    "8. Implementasi validasi dan Income Form": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777875639
+      }
+    ],
+    "9. Implementasi Income Table dengan delete": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777914347
+      }
+    ],
+    "10. Implementasi Monthly Summary Table": [
+      {
+        "executionId": "1246064e-0125-4b40-b7ad-11802596171b",
+        "chatSessionId": "sess_88f661ed-8d0a-4292-9b3e-7020ca18467d",
+        "timestamp": 1795777948801
+      }
+    ],
+    "11. Perakitan fungsi `renderAll()` dan inisialisasi aplikasi": [
+      {
+        "executionId": "4d43a717-9e96-4fbd-b952-299997d02ac0",
+        "chatSessionId": "sess_3f775344-6771-4bc7-b54f-ff7b549fb926",
+        "timestamp": 1795778339319
+      }
+    ]
+  }
+}
